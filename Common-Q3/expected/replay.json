@@ -1,0 +1,1533 @@
+{
+  "H_scope": "Recorded quadratic sums only. No independent field evaluation.",
+  "failed": [
+    "reverse-72-fine"
+  ],
+  "manifest_sha256": "5a306cd12837a4686f67c9a53f48d0b5c5c3b70cdd13811ef58620e193cad588",
+  "matched_H2": {
+    "forward": {
+      "H2_H_limit": 0.001,
+      "H2_H_rms_from_recorded_sums": 1.2706126376702014e-05,
+      "H2_MsV_rms": 1.1187504114664333e-05,
+      "H2_clock_max_phase_deg": 0.0006839410323096788,
+      "H2_clock_max_wave_relative": 1.2482334867873289e-05,
+      "H2_time_qualified": true,
+      "coarse_005": {
+        "diagnostic_only": false,
+        "max_phase_deg": 0.001198026847552602,
+        "max_wave_relative": 8.17864441065642e-05,
+        "spatial_within_limits": true
+      },
+      "dt_ps": 0.0025,
+      "failed_cases": {},
+      "initial_relative": 3.4969165961500975e-07,
+      "initial_tangent_relative": 3.4969165980921577e-07,
+      "matched_qualified": true,
+      "max_phase_deg": 0.0011980226146498859,
+      "max_wave_relative": 8.17863493463958e-05,
+      "missing": [],
+      "mixed_time_case": "forward-72-fine",
+      "mixed_time_qualified": true,
+      "spatial_within_limits": true
+    },
+    "reverse": {
+      "H2_H_limit": 0.001,
+      "H2_H_rms_from_recorded_sums": 0.0004980335866715479,
+      "H2_MsV_rms": 3.613072685774058e-05,
+      "H2_clock_max_phase_deg": 0.0004098244339026024,
+      "H2_clock_max_wave_relative": 7.461060430534124e-06,
+      "H2_time_qualified": true,
+      "coarse_005": {
+        "diagnostic_only": true,
+        "max_phase_deg": 0.004163240442817576,
+        "max_wave_relative": 7.368405514470229e-05,
+        "spatial_within_limits": true
+      },
+      "dt_ps": 0.0025,
+      "failed_cases": {},
+      "initial_relative": 0.0002472486653338247,
+      "initial_tangent_relative": 0.0002472486645320794,
+      "matched_qualified": true,
+      "max_phase_deg": 0.004163533014468934,
+      "max_wave_relative": 7.368519535312324e-05,
+      "missing": [],
+      "mixed_time_case": "reverse-72-half",
+      "mixed_time_qualified": true,
+      "spatial_within_limits": true
+    }
+  },
+  "missing": [],
+  "outcomes": {
+    "H4-forward-4-coarse": {
+      "archived_pass": true,
+      "energy": 1.0272227513041798e-11,
+      "initial_H2": 0.00021534916711678223,
+      "recomputed_checks": true
+    },
+    "H4-forward-4-fine": {
+      "MsV_rms": 2.5653022698897307e-07,
+      "archived_pass": true,
+      "energy": 2.698441470272428e-11,
+      "initial_H2": 0.00021534916711678223,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 1.7665079542730114e-06,
+      "recorded_H_native": 1.7665079527461488e-06
+    },
+    "H4-forward-72-coarse": {
+      "H2_same_step": {
+        "passed": true,
+        "phase_deg_max": 0.0038091219566634316,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.003547856118684975,
+            "phase_samples": 81,
+            "wave_relative": 8.271550593721313e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0038091219566634316,
+            "phase_samples": 81,
+            "wave_relative": 9.840127608364027e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.003713902429446963,
+            "phase_samples": 77,
+            "wave_relative": 0.00011748597607048544
+          },
+          "56": {
+            "phase_rms_deg": 0.0033538678355773256,
+            "phase_samples": 72,
+            "wave_relative": 0.00012297811701347797
+          }
+        },
+        "wave_max": 0.00012297811701347797
+      },
+      "archived_pass": true,
+      "energy": 3.8139758018473913e-10,
+      "initial_H2": 0.00021534916711678223,
+      "recomputed_checks": true
+    },
+    "H4-forward-72-fine": {
+      "H2_changed_step": {
+        "passed": true,
+        "phase_deg_max": 0.0038091034351955336,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.003547841660413311,
+            "phase_samples": 81,
+            "wave_relative": 8.27151897260335e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0038091034351955336,
+            "phase_samples": 81,
+            "wave_relative": 9.840090744870292e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.0037139126018214032,
+            "phase_samples": 77,
+            "wave_relative": 0.00011748595570727911
+          },
+          "56": {
+            "phase_rms_deg": 0.003353852219186838,
+            "phase_samples": 72,
+            "wave_relative": 0.000122977850685233
+          }
+        },
+        "wave_max": 0.000122977850685233
+      },
+      "MsV_rms": 4.4834459409912195e-06,
+      "archived_pass": true,
+      "energy": 1.898403656497294e-10,
+      "initial_H2": 0.00021534916711678223,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 3.078638262278343e-05,
+      "recorded_H_native": 3.0786382596523405e-05,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 7.169525790660795e-06,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 6.74110825542785e-06,
+            "phase_samples": 81,
+            "wave_relative": 1.6641256472907644e-07
+          },
+          "24": {
+            "phase_rms_deg": 6.548580020188086e-06,
+            "phase_samples": 81,
+            "wave_relative": 1.6156117281470738e-07
+          },
+          "48": {
+            "phase_rms_deg": 6.813794122152064e-06,
+            "phase_samples": 77,
+            "wave_relative": 1.679594533605187e-07
+          },
+          "56": {
+            "phase_rms_deg": 7.169525790660795e-06,
+            "phase_samples": 72,
+            "wave_relative": 1.7687519560272614e-07
+          }
+        },
+        "wave_max": 1.7687519560272614e-07
+      }
+    },
+    "H4-reverse-4-coarse": {
+      "archived_pass": true,
+      "energy": 1.946331984470362e-11,
+      "initial_H2": 0.00024724870667144113,
+      "recomputed_checks": true
+    },
+    "H4-reverse-4-fine": {
+      "MsV_rms": 1.0397595244099936e-09,
+      "archived_pass": true,
+      "energy": 7.316258709977319e-12,
+      "initial_H2": 0.00024724870667144113,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 8.31012251577348e-09,
+      "recorded_H_native": 8.310122290244175e-09
+    },
+    "H4-reverse-72-coarse": {
+      "H2_same_step": {
+        "passed": true,
+        "phase_deg_max": 0.0045694376301254995,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004541620387745616,
+            "phase_samples": 89,
+            "wave_relative": 0.00010200176253422608
+          },
+          "-24": {
+            "phase_rms_deg": 0.0045694376301254995,
+            "phase_samples": 89,
+            "wave_relative": 0.00011202839387147221
+          },
+          "-48": {
+            "phase_rms_deg": 0.0044982814498176205,
+            "phase_samples": 86,
+            "wave_relative": 0.000135498973224906
+          },
+          "-56": {
+            "phase_rms_deg": 0.004199447951214765,
+            "phase_samples": 80,
+            "wave_relative": 0.00014283559034789967
+          }
+        },
+        "wave_max": 0.00014283559034789967
+      },
+      "archived_pass": true,
+      "energy": 1.804285609807721e-10,
+      "initial_H2": 0.00024724870667144113,
+      "recomputed_checks": true
+    },
+    "H4-reverse-72-fine": {
+      "H2_changed_step": {
+        "passed": true,
+        "phase_deg_max": 0.004569444580523001,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004541632771457068,
+            "phase_samples": 89,
+            "wave_relative": 0.00010200199160912953
+          },
+          "-24": {
+            "phase_rms_deg": 0.004569444580523001,
+            "phase_samples": 89,
+            "wave_relative": 0.00011202857118753772
+          },
+          "-48": {
+            "phase_rms_deg": 0.004498277349418116,
+            "phase_samples": 86,
+            "wave_relative": 0.00013549909133019837
+          },
+          "-56": {
+            "phase_rms_deg": 0.0041994404930694815,
+            "phase_samples": 80,
+            "wave_relative": 0.00014283572038454876
+          }
+        },
+        "wave_max": 0.00014283572038454876
+      },
+      "MsV_rms": 1.838381815208613e-08,
+      "archived_pass": true,
+      "energy": 1.3973378010234683e-11,
+      "initial_H2": 0.00024724870667144113,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 1.4708098227400976e-07,
+      "recorded_H_native": 1.470809783159392e-07,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 1.0048968281398445e-07,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 7.757080836992117e-08,
+            "phase_samples": 89,
+            "wave_relative": 1.898163358262671e-09
+          },
+          "-24": {
+            "phase_rms_deg": 7.895598611349082e-08,
+            "phase_samples": 89,
+            "wave_relative": 1.9399545047708873e-09
+          },
+          "-48": {
+            "phase_rms_deg": 9.432226691027369e-08,
+            "phase_samples": 86,
+            "wave_relative": 2.3138554547369506e-09
+          },
+          "-56": {
+            "phase_rms_deg": 1.0048968281398445e-07,
+            "phase_samples": 79,
+            "wave_relative": 2.523729800454299e-09
+          }
+        },
+        "wave_max": 2.523729800454299e-09
+      }
+    },
+    "a0-coarse": {
+      "archived_pass": true,
+      "energy_balance": 6.299354328218428e-14,
+      "final_J": 3.4851862836044405e-27,
+      "initial_J": 3.485186283604225e-27,
+      "loss_J": 0.0,
+      "monotonic": 6.517667275929368e-24,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "a0-double": {
+      "archived_pass": true,
+      "energy_balance": 1.6468900185883666e-14,
+      "final_J": 1.394074515016934e-26,
+      "initial_J": 1.394074515016918e-26,
+      "loss_J": 0.0,
+      "monotonic": 1.8738293418296935e-23,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16,
+      "weak_linearity": {
+        "phase_floor_relative": 0.8265710034419719,
+        "phase_rms_deg": 3.429090017419054e-07,
+        "probe_relative": 5.613192263920318e-09,
+        "wave_relative": 3.338057047557723e-05
+      }
+    },
+    "a0-fine": {
+      "archived_pass": true,
+      "energy_balance": 7.94624434866769e-14,
+      "final_J": 3.485186283604475e-27,
+      "initial_J": 3.485186283604225e-27,
+      "linear_limit": {
+        "phase_floor_relative": 0.8265709258006948,
+        "phase_rms_deg": 1.0848213251441898e-05,
+        "probe_relative": 1.847164572082842e-07,
+        "wave_relative": 3.338163768620464e-05
+      },
+      "loss_J": 0.0,
+      "monotonic": 8.14708409491171e-24,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_pair": {
+        "phase_floor_relative": 0.8265710034419719,
+        "phase_rms_deg": 3.220892575802351e-05,
+        "probe_relative": 5.486702958194833e-07,
+        "wave_relative": 6.470483781436265e-07
+      }
+    },
+    "a0-zero": {
+      "archived_pass": true,
+      "final_J": 3.0505191065591303e-40,
+      "initial_J": -0.0,
+      "loss_J": 0.0,
+      "monotonic": 1.0824936652882334e-25,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16,
+      "sampled_zero_drift": 5.041698321317284e-16
+    },
+    "a02-coarse": {
+      "archived_pass": true,
+      "energy_balance": 1.5319937088663568e-13,
+      "final_J": 3.2040774413464094e-27,
+      "initial_J": 3.485186283604225e-27,
+      "loss_J": 2.8110884225833453e-28,
+      "monotonic": 0.0,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "a02-double": {
+      "archived_pass": true,
+      "energy_balance": 2.88077089970262e-14,
+      "final_J": 1.2816308226259479e-26,
+      "initial_J": 1.394074515016918e-26,
+      "loss_J": 1.1244369239100353e-27,
+      "monotonic": 0.0,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16,
+      "weak_linearity": {
+        "phase_floor_relative": 0.8055719263773866,
+        "phase_rms_deg": 3.3085857321736496e-07,
+        "probe_relative": 5.436145521741333e-09,
+        "wave_relative": 3.274526183641838e-05
+      }
+    },
+    "a02-fine": {
+      "archived_pass": true,
+      "energy_balance": 1.005889545302526e-13,
+      "final_J": 3.2040770505502546e-27,
+      "initial_J": 3.485186283604225e-27,
+      "loss_J": 2.811092330542928e-28,
+      "monotonic": 0.0,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_pair": {
+        "phase_floor_relative": 0.8055719263773866,
+        "phase_rms_deg": 3.098992973933749e-05,
+        "probe_relative": 5.361143665956051e-07,
+        "wave_relative": 6.235031575987965e-07
+      }
+    },
+    "a02-zero": {
+      "archived_pass": true,
+      "final_J": 3.0492993857734653e-40,
+      "initial_J": -0.0,
+      "loss_J": 1.0456309762892734e-49,
+      "monotonic": 1.082060840745629e-25,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16,
+      "sampled_zero_drift": 4.66593521526555e-16
+    },
+    "forward-72-coarse": {
+      "archived_pass": true,
+      "combined_H2_diagnostic_only": {
+        "passed": true,
+        "phase_deg_max": 0.000816302713847797,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0006104734498471507,
+            "phase_samples": 81,
+            "wave_relative": 4.793824763327505e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0005564847163598649,
+            "phase_samples": 81,
+            "wave_relative": 5.604633774308843e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.0007742740726550893,
+            "phase_samples": 77,
+            "wave_relative": 7.534631478222074e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.000816302713847797,
+            "phase_samples": 72,
+            "wave_relative": 8.376857213211385e-05
+          }
+        },
+        "wave_max": 8.376857213211385e-05
+      },
+      "energy_balance": 1.3220535777236364e-12,
+      "linear_limit_MsV": 3.053799753807326e-05,
+      "linear_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0009134786198205226,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0005113995889464047,
+            "phase_samples": 81,
+            "wave_relative": 9.43244095886392e-06
+          },
+          "24": {
+            "phase_rms_deg": 0.0006023913204425556,
+            "phase_samples": 81,
+            "wave_relative": 1.1144222965943997e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.0008189965261094128,
+            "phase_samples": 77,
+            "wave_relative": 1.5043924502007987e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.0009134786198205226,
+            "phase_samples": 72,
+            "wave_relative": 1.66704864758694e-05
+          }
+        },
+        "wave_max": 1.66704864758694e-05
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "forward-72-fine": {
+      "archived_pass": true,
+      "combined_H2_diagnostic_only": {
+        "passed": true,
+        "phase_deg_max": 0.001049969512854495,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0005806683615732195,
+            "phase_samples": 81,
+            "wave_relative": 4.7525789285748315e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0007427108928560186,
+            "phase_samples": 81,
+            "wave_relative": 5.561224886486608e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.001049969512854495,
+            "phase_samples": 77,
+            "wave_relative": 7.42182342526881e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.001041003154983833,
+            "phase_samples": 72,
+            "wave_relative": 8.197363539453699e-05
+          }
+        },
+        "wave_max": 8.197363539453699e-05
+      },
+      "energy_balance": 1.510569447304988e-12,
+      "linear_limit_MsV": 2.6896691315473032e-05,
+      "linear_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0002295468239202619,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0001287303194000181,
+            "phase_samples": 81,
+            "wave_relative": 2.372988606297124e-06
+          },
+          "24": {
+            "phase_rms_deg": 0.00015154510963413928,
+            "phase_samples": 81,
+            "wave_relative": 2.8023283870675665e-06
+          },
+          "48": {
+            "phase_rms_deg": 0.0002058663048082081,
+            "phase_samples": 77,
+            "wave_relative": 3.780566959922524e-06
+          },
+          "56": {
+            "phase_rms_deg": 0.0002295468239202619,
+            "phase_samples": 72,
+            "wave_relative": 4.188296779145465e-06
+          }
+        },
+        "wave_max": 4.188296779145465e-06
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 1.3025586144852423e-05,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 1.1192179726329311e-05,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0006839319226674686,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0003826694728014196,
+            "phase_samples": 81,
+            "wave_relative": 7.059462623038035e-06
+          },
+          "24": {
+            "phase_rms_deg": 0.00045084643788349446,
+            "phase_samples": 81,
+            "wave_relative": 8.341904811751968e-06
+          },
+          "48": {
+            "phase_rms_deg": 0.0006131303813694306,
+            "phase_samples": 77,
+            "wave_relative": 1.1263367809094283e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.0006839319226674686,
+            "phase_samples": 72,
+            "wave_relative": 1.2482201411715419e-05
+          }
+        },
+        "wave_max": 1.2482201411715419e-05
+      }
+    },
+    "mixed-forward-4-fine": {
+      "MsV_rms": 1.7959021763795917e-07,
+      "archived_pass": true,
+      "energy": 1.5127232799727608e-11,
+      "initial_H2": 3.4969166069656023e-07,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 1.960145159750283e-06,
+      "recorded_H_native": 1.9601451580362337e-06
+    },
+    "mixed-forward-72-coarse": {
+      "H2_same_step": {
+        "passed": true,
+        "phase_deg_max": 0.0012001070167884811,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0006251468654378977,
+            "phase_samples": 81,
+            "wave_relative": 4.7622585946754054e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0008509396510745482,
+            "phase_samples": 81,
+            "wave_relative": 5.574861884368073e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.0012001070167884811,
+            "phase_samples": 77,
+            "wave_relative": 7.422421725695212e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.0011974545626328463,
+            "phase_samples": 72,
+            "wave_relative": 8.17951586368309e-05
+          }
+        },
+        "wave_max": 8.17951586368309e-05
+      },
+      "archived_pass": true,
+      "energy": 3.754245803122558e-10,
+      "initial_H2": 3.4969166069656023e-07,
+      "recomputed_checks": true
+    },
+    "mixed-forward-72-fine": {
+      "H2_changed_step": {
+        "passed": true,
+        "phase_deg_max": 0.0012000990058244096,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0006251524643509167,
+            "phase_samples": 81,
+            "wave_relative": 4.7622594970680896e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0008509499346307563,
+            "phase_samples": 81,
+            "wave_relative": 5.5748592419706914e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.0012000990058244096,
+            "phase_samples": 77,
+            "wave_relative": 7.422401960561204e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.001197454225882515,
+            "phase_samples": 72,
+            "wave_relative": 8.17949610738076e-05
+          }
+        },
+        "wave_max": 8.17949610738076e-05
+      },
+      "MsV_rms": 2.1602110036806527e-07,
+      "archived_pass": true,
+      "energy": 1.3043803814838384e-09,
+      "initial_H2": 3.4969166069656023e-07,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 2.323094828003707e-06,
+      "recorded_H_native": 2.3230948260007927e-06,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 2.884738260590092e-08,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 2.5909515510478897e-08,
+            "phase_samples": 81,
+            "wave_relative": 8.682834042941942e-10
+          },
+          "24": {
+            "phase_rms_deg": 2.884738260590092e-08,
+            "phase_samples": 81,
+            "wave_relative": 8.68508439005413e-10
+          },
+          "48": {
+            "phase_rms_deg": 2.3384374430499525e-08,
+            "phase_samples": 77,
+            "wave_relative": 6.854845800166049e-10
+          },
+          "56": {
+            "phase_rms_deg": 1.9599362091570586e-08,
+            "phase_samples": 72,
+            "wave_relative": 7.26244342708492e-10
+          }
+        },
+        "wave_max": 8.68508439005413e-10
+      }
+    },
+    "mixed-reverse-4-fine": {
+      "MsV_rms": 1.701929668049615e-08,
+      "archived_pass": true,
+      "energy": 7.316369732279782e-12,
+      "initial_H2": 0.0002472486740781823,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 2.777240537477786e-07,
+      "recorded_H_native": 2.777240461432126e-07
+    },
+    "mixed-reverse-72-coarse": {
+      "H2_same_step": {
+        "passed": true,
+        "phase_deg_max": 0.004214548277495649,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004214548277495649,
+            "phase_samples": 89,
+            "wave_relative": 7.457187059223875e-05
+          },
+          "-24": {
+            "phase_rms_deg": 0.003656529446275011,
+            "phase_samples": 89,
+            "wave_relative": 6.558404980171654e-05
+          },
+          "-48": {
+            "phase_rms_deg": 0.0027282704064033403,
+            "phase_samples": 86,
+            "wave_relative": 5.171615577038202e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.002328555134191824,
+            "phase_samples": 80,
+            "wave_relative": 4.631081379751474e-05
+          }
+        },
+        "wave_max": 7.457187059223875e-05
+      },
+      "archived_pass": true,
+      "energy": 2.439604074311319e-10,
+      "initial_H2": 0.0002472486740781823,
+      "recomputed_checks": true
+    },
+    "mixed-reverse-72-fine": {
+      "H2_changed_step": {
+        "passed": true,
+        "phase_deg_max": 0.004214584919760424,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004214584919760424,
+            "phase_samples": 89,
+            "wave_relative": 7.457252149724701e-05
+          },
+          "-24": {
+            "phase_rms_deg": 0.0036565581892140913,
+            "phase_samples": 89,
+            "wave_relative": 6.558459881134876e-05
+          },
+          "-48": {
+            "phase_rms_deg": 0.00272827109729042,
+            "phase_samples": 86,
+            "wave_relative": 5.171631453411257e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.0023285538012558023,
+            "phase_samples": 80,
+            "wave_relative": 4.6310983796361015e-05
+          }
+        },
+        "wave_max": 7.457252149724701e-05
+      },
+      "MsV_rms": 3.8331954913033365e-08,
+      "archived_pass": true,
+      "energy": 2.250322150842976e-11,
+      "initial_H2": 0.0002472486740781823,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 5.289730448031475e-07,
+      "recorded_H_native": 5.289730304603523e-07,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 7.268331235913684e-08,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 5.155385549768023e-08,
+            "phase_samples": 89,
+            "wave_relative": 1.0120563569132343e-09
+          },
+          "-24": {
+            "phase_rms_deg": 5.0101112371246364e-08,
+            "phase_samples": 89,
+            "wave_relative": 1.0313428274142664e-09
+          },
+          "-48": {
+            "phase_rms_deg": 5.798383128017262e-08,
+            "phase_samples": 86,
+            "wave_relative": 1.3080847752691252e-09
+          },
+          "-56": {
+            "phase_rms_deg": 7.268331235913684e-08,
+            "phase_samples": 79,
+            "wave_relative": 1.5607190435200332e-09
+          }
+        },
+        "wave_max": 1.5607190435200332e-09
+      }
+    },
+    "qa": {
+      "archived_pass": true,
+      "recomputed_checks": true,
+      "recorded_only": true
+    },
+    "reverse-4-coarse": {
+      "archived_pass": true,
+      "energy_balance": 9.08162434143378e-14,
+      "linear_limit_MsV": 4.0991926696693985e-05,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "reverse-4-fine": {
+      "archived_pass": true,
+      "energy_balance": 2.2581936320875684e-13,
+      "linear_limit_MsV": 3.8776510945679676e-05,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 8.004722840023976e-05,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 1.0294653749936342e-05,
+      "time_ports": {
+        "passed": true,
+        "phase_floor_relative": 0.8409976498418802,
+        "phase_rms_deg": 2.5113040784246292e-05,
+        "wave_relative": 5.832419155823122e-07
+      }
+    },
+    "reverse-4-half": {
+      "archived_pass": true,
+      "energy_balance": 9.43689570931383e-14,
+      "gmres_4ps_parity": {
+        "limit": 1e-08,
+        "passed": true,
+        "same_step_J": 1.6500447322906432e-15,
+        "same_step_energy": 8.271360443587929e-14,
+        "same_step_source": 6.040940244385054e-16
+      },
+      "linear_limit_MsV": 3.863339678724877e-05,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 2.0046184046360255e-05,
+      "recorded_cache": {
+        "actual_fft_calls": 19201,
+        "exact_comparisons": 9,
+        "integration_s": 334.9124881000025,
+        "negative_control": true,
+        "saved_fft_calls": 3200
+      },
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 2.5779773207119515e-06,
+      "time_ports": {
+        "passed": true,
+        "phase_floor_relative": 0.840997543046414,
+        "phase_rms_deg": 6.271170624362143e-06,
+        "wave_relative": 1.457188163566401e-07
+      }
+    },
+    "reverse-72-coarse": {
+      "archived_pass": true,
+      "combined_H2_diagnostic_only": {
+        "passed": true,
+        "phase_deg_max": 0.0040412804592333575,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.0040412804592333575,
+            "phase_samples": 89,
+            "wave_relative": 7.167130402375125e-05
+          },
+          "-24": {
+            "phase_rms_deg": 0.003458170805924853,
+            "phase_samples": 89,
+            "wave_relative": 6.247311727542094e-05
+          },
+          "-48": {
+            "phase_rms_deg": 0.0024935263236670314,
+            "phase_samples": 86,
+            "wave_relative": 4.8760339881557585e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.0021157320120084823,
+            "phase_samples": 80,
+            "wave_relative": 4.4160601301545655e-05
+          }
+        },
+        "wave_max": 7.167130402375125e-05
+      },
+      "energy_balance": 4.347633364432113e-13,
+      "linear_limit_MsV": 0.00023107887945416814,
+      "linear_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0006077307676594156,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.00030624077258225804,
+            "phase_samples": 89,
+            "wave_relative": 6.125786641742303e-06
+          },
+          "-24": {
+            "phase_rms_deg": 0.0003622295566080221,
+            "phase_samples": 89,
+            "wave_relative": 7.102068467575785e-06
+          },
+          "-48": {
+            "phase_rms_deg": 0.0005291434012778468,
+            "phase_samples": 86,
+            "wave_relative": 1.0308094482914633e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.0006077307676594156,
+            "phase_samples": 79,
+            "wave_relative": 1.1944293049663454e-05
+          }
+        },
+        "wave_max": 1.1944293049663454e-05
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "reverse-72-fine": {
+      "archived_pass": false,
+      "combined_H2_diagnostic_only": {
+        "passed": true,
+        "phase_deg_max": 0.004169789330218687,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004169789330218687,
+            "phase_samples": 89,
+            "wave_relative": 7.381922441984652e-05
+          },
+          "-24": {
+            "phase_rms_deg": 0.0036046668052582198,
+            "phase_samples": 89,
+            "wave_relative": 6.476119457682359e-05
+          },
+          "-48": {
+            "phase_rms_deg": 0.002662658165302461,
+            "phase_samples": 86,
+            "wave_relative": 5.0841028338802926e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.0022645649830068198,
+            "phase_samples": 80,
+            "wave_relative": 4.5575747386076215e-05
+          }
+        },
+        "wave_max": 7.381922441984652e-05
+      },
+      "energy_balance": 2.8910207561239076e-13,
+      "linear_limit_MsV": 6.686354658276241e-05,
+      "linear_ports": {
+        "passed": true,
+        "phase_deg_max": 0.00015416030094505889,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 7.826008412330474e-05,
+            "phase_samples": 89,
+            "wave_relative": 1.574055987518254e-06
+          },
+          "-24": {
+            "phase_rms_deg": 9.213161004839872e-05,
+            "phase_samples": 89,
+            "wave_relative": 1.8145517363205622e-06
+          },
+          "-48": {
+            "phase_rms_deg": 0.00013432345117928091,
+            "phase_samples": 86,
+            "wave_relative": 2.6276104387714895e-06
+          },
+          "-56": {
+            "phase_rms_deg": 0.00015416030094505889,
+            "phase_samples": 79,
+            "wave_relative": 3.0465152363285977e-06
+          }
+        },
+        "wave_max": 3.0465152363285977e-06
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": false,
+      "recorded_H_cpu": 0.0013673977832967495,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 0.00017578941064405986,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0004570935797778761,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.0002305269606169849,
+            "phase_samples": 89,
+            "wave_relative": 4.629124202950405e-06
+          },
+          "-24": {
+            "phase_rms_deg": 0.00027218060280432904,
+            "phase_samples": 89,
+            "wave_relative": 5.3522656269136724e-06
+          },
+          "-48": {
+            "phase_rms_deg": 0.0003975687545373003,
+            "phase_samples": 86,
+            "wave_relative": 7.765752435918513e-06
+          },
+          "-56": {
+            "phase_rms_deg": 0.0004570935797778761,
+            "phase_samples": 79,
+            "wave_relative": 9.007567505201429e-06
+          }
+        },
+        "wave_max": 9.007567505201429e-06
+      }
+    },
+    "reverse-72-half": {
+      "archived_pass": true,
+      "combined_H2_diagnostic_only": {
+        "passed": true,
+        "phase_deg_max": 0.004202663609330924,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004202663609330924,
+            "phase_samples": 89,
+            "wave_relative": 7.43716893966575e-05
+          },
+          "-24": {
+            "phase_rms_deg": 0.003642761184618234,
+            "phase_samples": 89,
+            "wave_relative": 6.536466336621457e-05
+          },
+          "-48": {
+            "phase_rms_deg": 0.002710692150875148,
+            "phase_samples": 86,
+            "wave_relative": 5.1477970228813254e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.0023112139061218354,
+            "phase_samples": 80,
+            "wave_relative": 4.6105550052858614e-05
+          }
+        },
+        "wave_max": 7.43716893966575e-05
+      },
+      "energy_balance": 4.927169783286445e-13,
+      "linear_limit_MsV": 3.273291528277049e-05,
+      "linear_ports": {
+        "passed": true,
+        "phase_deg_max": 3.946365412349746e-05,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 2.0238945199021646e-05,
+            "phase_samples": 89,
+            "wave_relative": 4.0437469342342726e-07
+          },
+          "-24": {
+            "phase_rms_deg": 2.3788097499318904e-05,
+            "phase_samples": 89,
+            "wave_relative": 4.6610998150217774e-07
+          },
+          "-48": {
+            "phase_rms_deg": 3.449184565306647e-05,
+            "phase_samples": 86,
+            "wave_relative": 6.721938204677724e-07
+          },
+          "-56": {
+            "phase_rms_deg": 3.946365412349746e-05,
+            "phase_samples": 79,
+            "wave_relative": 7.771413981227529e-07
+          }
+        },
+        "wave_max": 7.771413981227529e-07
+      },
+      "prefix_cartesian": 0.0,
+      "prefix_energy": 0.0,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 0.00035194980624120184,
+      "recorded_cache": {
+        "actual_fft_calls": 345601,
+        "integration_s": 5676.376494500029,
+        "saved_fft_calls": 57600
+      },
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 4.5231246410798613e-05,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0001147600223153152,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 5.806973629289397e-05,
+            "phase_samples": 89,
+            "wave_relative": 1.1710976470266715e-06
+          },
+          "-24": {
+            "phase_rms_deg": 6.838351391625388e-05,
+            "phase_samples": 89,
+            "wave_relative": 1.349628309064741e-06
+          },
+          "-48": {
+            "phase_rms_deg": 9.988217084402606e-05,
+            "phase_samples": 86,
+            "wave_relative": 1.9569391231297222e-06
+          },
+          "-56": {
+            "phase_rms_deg": 0.0001147600223153152,
+            "phase_samples": 79,
+            "wave_relative": 2.2712842862935644e-06
+          }
+        },
+        "wave_max": 2.2712842862935644e-06
+      }
+    },
+    "uniform-forward-4-coarse": {
+      "CPU_linear_MsV_diagnostic": 3.3358447078807326e-05,
+      "archived_pass": true,
+      "energy_balance": 3.9745984281580604e-14,
+      "failed_checks": [],
+      "initial_H2_relative": 2.2694832438031638e-11,
+      "initial_seed_relative": 1.3221239102841168e-21,
+      "master_relative": 2.2872899149208317e-16,
+      "recomputed_checks": true,
+      "recorded_three_step_parity": 1.0108290604559131e-16,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "uniform-forward-4-fine": {
+      "CPU_linear_MsV_diagnostic": 3.33483251081146e-05,
+      "archived_pass": true,
+      "energy_balance": 2.6645352591003757e-14,
+      "failed_checks": [],
+      "initial_H2_relative": 2.2694832438031638e-11,
+      "initial_seed_relative": 1.3221239102841168e-21,
+      "master_relative": 2.2872899149208317e-16,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 7.223365755951962e-07,
+      "recorded_three_step_parity": 1.2777283245239412e-17,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 6.365775765832159e-07,
+      "time_ports": {
+        "passed": true,
+        "phase_floor_relative": 0.8265710058995767,
+        "phase_rms_deg": 3.2220520877653584e-05,
+        "wave_relative": 5.48746270528616e-07
+      },
+      "time_qualified": true
+    },
+    "uniform-forward-72-coarse": {
+      "CPU_linear_MsV_diagnostic": 3.052046500435909e-05,
+      "CPU_linear_ports_diagnostic": {
+        "passed": true,
+        "phase_deg_max": 0.0009111492220502845,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0005098080577815077,
+            "phase_samples": 81,
+            "wave_relative": 9.405913863472127e-06
+          },
+          "24": {
+            "phase_rms_deg": 0.0006006073246040333,
+            "phase_samples": 81,
+            "wave_relative": 1.1114538525355733e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.0008168070475405291,
+            "phase_samples": 77,
+            "wave_relative": 1.500724435773094e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.0009111492220502845,
+            "phase_samples": 72,
+            "wave_relative": 1.6631396767981565e-05
+          }
+        },
+        "wave_max": 1.6631396767981565e-05
+      },
+      "archived_pass": true,
+      "energy_balance": 1.3855583347321954e-13,
+      "failed_checks": [],
+      "initial_H2_relative": 2.2694832438031638e-11,
+      "initial_seed_relative": 1.3221239102841168e-21,
+      "master_relative": 2.2872899149208317e-16,
+      "mixed_vs_H2": {
+        "aux_nm": 0.5,
+        "diagnostic_only": false,
+        "dt_ps": 0.005,
+        "initial_pass": true,
+        "initial_relative": 3.4969165961500975e-07,
+        "initial_tangent_relative": 3.4969165980921577e-07,
+        "matched_qualified": null,
+        "mixed_time_qualified": true,
+        "passed": true,
+        "phase_deg_max": 0.001198026847552602,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0006247978479417398,
+            "phase_samples": 81,
+            "wave_relative": 4.7621929862140456e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0008495384774307531,
+            "phase_samples": 81,
+            "wave_relative": 5.5742810181560575e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.001198026847552602,
+            "phase_samples": 77,
+            "wave_relative": 7.421462069410282e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.0011953122834941373,
+            "phase_samples": 72,
+            "wave_relative": 8.17864441065642e-05
+          }
+        },
+        "ports_pass": true,
+        "spatial_within_limits": true,
+        "wave_max": 8.17864441065642e-05
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "uniform-forward-72-fine": {
+      "CPU_linear_MsV_diagnostic": 2.6891135727425434e-05,
+      "CPU_linear_ports_diagnostic": {
+        "passed": true,
+        "phase_deg_max": 0.00022720807876355483,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.00012712693355614306,
+            "phase_samples": 81,
+            "wave_relative": 2.3462744311484506e-06
+          },
+          "24": {
+            "phase_rms_deg": 0.00014974863664112188,
+            "phase_samples": 81,
+            "wave_relative": 2.772445744307005e-06
+          },
+          "48": {
+            "phase_rms_deg": 0.00020366383226779985,
+            "phase_samples": 77,
+            "wave_relative": 3.7436870635474353e-06
+          },
+          "56": {
+            "phase_rms_deg": 0.00022720807876355483,
+            "phase_samples": 72,
+            "wave_relative": 4.149074674889634e-06
+          }
+        },
+        "wave_max": 4.149074674889634e-06
+      },
+      "archived_pass": true,
+      "energy_balance": 1.3389289676979388e-13,
+      "failed_checks": [],
+      "initial_H2_relative": 2.2694832438031638e-11,
+      "initial_seed_relative": 1.3221239102841168e-21,
+      "master_relative": 2.2872899149208317e-16,
+      "matched_qualified": true,
+      "mixed_vs_H2": {
+        "H2_time_qualified": true,
+        "aux_nm": 0.5,
+        "diagnostic_only": false,
+        "dt_ps": 0.0025,
+        "initial_pass": true,
+        "initial_relative": 3.4969165961500975e-07,
+        "initial_tangent_relative": 3.4969165980921577e-07,
+        "matched_qualified": true,
+        "mixed_time_qualified": true,
+        "passed": true,
+        "phase_deg_max": 0.0011980226146498859,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0006247923033957888,
+            "phase_samples": 81,
+            "wave_relative": 4.762182569328655e-05
+          },
+          "24": {
+            "phase_rms_deg": 0.0008495332963962448,
+            "phase_samples": 81,
+            "wave_relative": 5.5742715650343954e-05
+          },
+          "48": {
+            "phase_rms_deg": 0.0011980226146498859,
+            "phase_samples": 77,
+            "wave_relative": 7.421453985251715e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.001195320165296387,
+            "phase_samples": 72,
+            "wave_relative": 8.17863493463958e-05
+          }
+        },
+        "ports_pass": true,
+        "spatial_within_limits": true,
+        "wave_max": 8.17863493463958e-05
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 1.2706126376702014e-05,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 1.1187504114664333e-05,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0006839410323096788,
+        "ports": {
+          "12": {
+            "phase_rms_deg": 0.0003826817311991135,
+            "phase_samples": 81,
+            "wave_relative": 7.059653872265381e-06
+          },
+          "24": {
+            "phase_rms_deg": 0.0004508591222153417,
+            "phase_samples": 81,
+            "wave_relative": 8.342107244372333e-06
+          },
+          "48": {
+            "phase_rms_deg": 0.0006131431991868243,
+            "phase_samples": 77,
+            "wave_relative": 1.1263568998184051e-05
+          },
+          "56": {
+            "phase_rms_deg": 0.0006839410323096788,
+            "phase_samples": 72,
+            "wave_relative": 1.2482334867873289e-05
+          }
+        },
+        "wave_max": 1.2482334867873289e-05
+      },
+      "time_qualified": true
+    },
+    "uniform-reverse-4-coarse": {
+      "CPU_linear_MsV_diagnostic": 4.93480613873599e-05,
+      "archived_pass": true,
+      "energy_balance": 2.3592239273284576e-13,
+      "failed_checks": [],
+      "initial_H2_relative": 7.093935675289012e-10,
+      "initial_seed_relative": 5.699568413683698e-22,
+      "master_relative": 2.358713751821382e-16,
+      "recomputed_checks": true,
+      "recorded_three_step_parity": 7.250851724107288e-17,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "uniform-reverse-4-fine": {
+      "CPU_linear_MsV_diagnostic": 3.897821217036239e-05,
+      "archived_pass": true,
+      "energy_balance": 1.3600232051658168e-13,
+      "failed_checks": [],
+      "initial_H2_relative": 7.093935675289012e-10,
+      "initial_seed_relative": 5.699568413683698e-22,
+      "master_relative": 2.358713751821382e-16,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 0.0004762270910461967,
+      "recorded_three_step_parity": 1.3669350732266491e-17,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 2.9919571258538614e-05,
+      "time_ports": {
+        "passed": true,
+        "phase_floor_relative": 0.8409960547973292,
+        "phase_rms_deg": 1.2126087610540108e-05,
+        "wave_relative": 2.2832624358311062e-07
+      },
+      "time_qualified": true
+    },
+    "uniform-reverse-72-coarse": {
+      "CPU_linear_MsV_diagnostic": 4.8156594935462024e-05,
+      "CPU_linear_ports_diagnostic": {
+        "passed": true,
+        "phase_deg_max": 0.0004855937531439025,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.00021711312665686832,
+            "phase_samples": 89,
+            "wave_relative": 3.967202224438951e-06
+          },
+          "-24": {
+            "phase_rms_deg": 0.00027472392867936767,
+            "phase_samples": 89,
+            "wave_relative": 5.058065671096585e-06
+          },
+          "-48": {
+            "phase_rms_deg": 0.00042298817798570783,
+            "phase_samples": 86,
+            "wave_relative": 7.796750708148509e-06
+          },
+          "-56": {
+            "phase_rms_deg": 0.0004855937531439025,
+            "phase_samples": 80,
+            "wave_relative": 8.93260476069925e-06
+          }
+        },
+        "wave_max": 8.93260476069925e-06
+      },
+      "archived_pass": true,
+      "energy_balance": 1.845412711531935e-12,
+      "failed_checks": [],
+      "initial_H2_relative": 7.093935675289012e-10,
+      "initial_seed_relative": 5.699568413683698e-22,
+      "master_relative": 2.358713751821382e-16,
+      "mixed_vs_H2": {
+        "aux_nm": 0.25,
+        "diagnostic_only": true,
+        "dt_ps": 0.005,
+        "initial_pass": true,
+        "initial_relative": 0.0002472486653338247,
+        "initial_tangent_relative": 0.0002472486645320794,
+        "matched_qualified": null,
+        "mixed_time_qualified": false,
+        "passed": null,
+        "phase_deg_max": 0.004163240442817576,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004163240442817576,
+            "phase_samples": 89,
+            "wave_relative": 7.368405514470229e-05
+          },
+          "-24": {
+            "phase_rms_deg": 0.003604063318059122,
+            "phase_samples": 89,
+            "wave_relative": 6.467581660312702e-05
+          },
+          "-48": {
+            "phase_rms_deg": 0.0026778484808548894,
+            "phase_samples": 86,
+            "wave_relative": 5.0891706201034125e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.0022800039371625265,
+            "phase_samples": 80,
+            "wave_relative": 4.5545720390153385e-05
+          }
+        },
+        "ports_pass": true,
+        "spatial_within_limits": true,
+        "wave_max": 7.368405514470229e-05
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": true,
+      "sampled_unit": 2.220446049250313e-16
+    },
+    "uniform-reverse-72-fine": {
+      "CPU_linear_MsV_diagnostic": 4.245249239396612e-05,
+      "CPU_linear_ports_diagnostic": {
+        "passed": true,
+        "phase_deg_max": 7.842328353272016e-05,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 3.2248472848855394e-05,
+            "phase_samples": 89,
+            "wave_relative": 6.344529224611105e-07
+          },
+          "-24": {
+            "phase_rms_deg": 4.0271099072861725e-05,
+            "phase_samples": 89,
+            "wave_relative": 8.127453384194749e-07
+          },
+          "-48": {
+            "phase_rms_deg": 6.568396428670543e-05,
+            "phase_samples": 86,
+            "wave_relative": 1.3032097492876227e-06
+          },
+          "-56": {
+            "phase_rms_deg": 7.842328353272016e-05,
+            "phase_samples": 80,
+            "wave_relative": 1.5395265546234817e-06
+          }
+        },
+        "wave_max": 1.5395265546234817e-06
+      },
+      "archived_pass": true,
+      "energy_balance": 1.9275692153541968e-12,
+      "failed_checks": [],
+      "initial_H2_relative": 7.093935675289012e-10,
+      "initial_seed_relative": 5.699568413683698e-22,
+      "master_relative": 2.358713751821382e-16,
+      "matched_qualified": true,
+      "mixed_vs_H2": {
+        "H2_time_qualified": true,
+        "aux_nm": 0.25,
+        "diagnostic_only": false,
+        "dt_ps": 0.0025,
+        "initial_pass": true,
+        "initial_relative": 0.0002472486653338247,
+        "initial_tangent_relative": 0.0002472486645320794,
+        "matched_qualified": true,
+        "mixed_time_qualified": true,
+        "passed": true,
+        "phase_deg_max": 0.004163533014468934,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.004163533014468934,
+            "phase_samples": 89,
+            "wave_relative": 7.368519535312324e-05
+          },
+          "-24": {
+            "phase_rms_deg": 0.003604105379129503,
+            "phase_samples": 89,
+            "wave_relative": 6.468240335239111e-05
+          },
+          "-48": {
+            "phase_rms_deg": 0.0026759904020921357,
+            "phase_samples": 86,
+            "wave_relative": 5.086642007486812e-05
+          },
+          "-56": {
+            "phase_rms_deg": 0.0022802281791646293,
+            "phase_samples": 80,
+            "wave_relative": 4.555632400493613e-05
+          }
+        },
+        "ports_pass": true,
+        "spatial_within_limits": true,
+        "wave_max": 7.368519535312324e-05
+      },
+      "prefix_MsV": 0.0,
+      "recomputed_checks": true,
+      "recorded_H_cpu": 0.0004980335866715479,
+      "sampled_unit": 2.220446049250313e-16,
+      "time_MsV": 3.613072685774058e-05,
+      "time_ports": {
+        "passed": true,
+        "phase_deg_max": 0.0004098244339026024,
+        "ports": {
+          "-12": {
+            "phase_rms_deg": 0.00019637053623076337,
+            "phase_samples": 89,
+            "wave_relative": 3.5421066924624123e-06
+          },
+          "-24": {
+            "phase_rms_deg": 0.0002427142792029548,
+            "phase_samples": 89,
+            "wave_relative": 4.4059792700469e-06
+          },
+          "-48": {
+            "phase_rms_deg": 0.0003610999378467133,
+            "phase_samples": 86,
+            "wave_relative": 6.580529000267171e-06
+          },
+          "-56": {
+            "phase_rms_deg": 0.0004098244339026024,
+            "phase_samples": 80,
+            "wave_relative": 7.461060430534124e-06
+          }
+        },
+        "wave_max": 7.461060430534124e-06
+      },
+      "time_qualified": true
+    }
+  },
+  "replay_matches": true,
+  "reverse_72ps_pairs": {
+    "reverse-72-fine": {
+      "H_limit": 0.001,
+      "H_rms_from_recorded_sums": 0.0013673977832967495,
+      "MsV_rms": 0.00017578941064405986,
+      "archived_case_pass": false,
+      "clock_pass": false,
+      "coarse_ps": 0.005,
+      "decision_sha256": "aa031a6fadb442914d11c8996e8121006cd27f367d70c76afa927b0696ee4976",
+      "fine_ps": 0.0025,
+      "max_phase_deg": 0.0004570935797778761,
+      "max_wave_relative": 9.007567505201429e-06,
+      "time_H": false,
+      "time_MsV": true,
+      "time_ports": true
+    },
+    "reverse-72-half": {
+      "H_limit": 0.001,
+      "H_rms_from_recorded_sums": 0.00035194980624120184,
+      "MsV_rms": 4.5231246410798613e-05,
+      "archived_case_pass": true,
+      "clock_pass": true,
+      "coarse_ps": 0.0025,
+      "decision_sha256": "fcd51ee40ee98142e453719e7735ec90297a2f4f0063191bedca2d6954d860da",
+      "fine_ps": 0.00125,
+      "max_phase_deg": 0.0001147600223153152,
+      "max_wave_relative": 2.2712842862935644e-06,
+      "time_H": true,
+      "time_MsV": true,
+      "time_ports": true
+    }
+  },
+  "status": "REFINED_PASS_PRIOR_FAIL",
+  "with_h2": true,
+  "with_half": true
+}

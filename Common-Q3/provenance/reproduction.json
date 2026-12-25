@@ -1,0 +1,32 @@
+{
+  "release_note": "Original tested distribution plus revised documentation, provenance and a path-independent launcher for the sole 20% timing-screen exception. No solver code was changed.",
+  "tested_program_zip_sha256": "94a72a586473090fd00081bf42569413cc2c403cab274581621e200e72f149fd",
+  "tested_manifest_sha256": "39ec358aee2a7c3f7948bc3102bd74e7e285290eadce7565b5dbccff18bfe186",
+  "tested_private_double_binding_sha256": "9938fc0fd0536cdf839bd65e8cf1c9a0f2d90b0aa6b6c34271adf0f1da40c25d",
+  "standard_cli_sha256": "80e95cce43eb804b0b16250979f4e26d84fec410954f83bc3a09ab30b945963e",
+  "historical_external_launcher_sha256": "c1d698016855e934b7e8bf4acb067248c661de0d7ed9d7298c84ab89fa3c8ed9",
+  "portable_optional_launcher_sha256": "d864c55b2f1d6f0b4a6cb59eba2e18c6518cdc2edd69ab2786f3adce5ca8e514",
+  "case": "mixed-reverse-1p25",
+  "duration_ps": 72,
+  "screening": {
+    "pilot_raw_sha": "60d7e9ca897b81a18d4291fe62bf72118e6375b5aa0228ea738fe44812c7341e",
+    "pilot_s": 485.4538332000375,
+    "extra_seconds": 120,
+    "hard_limit_s": 10800,
+    "standard_margin": 0.3,
+    "standard_s": 11479.619696880878,
+    "authorized_margin": 0.2,
+    "authorized_s": 10605.802797120808
+  },
+  "case_scope": "The historical launcher fixed both machine paths and case. The portable launcher keeps the case lock and takes an explicit output root. It has been statically checked only.",
+  "pilot_4ps_sha256": "c62b19ee642f72dc9265836866629a47741e3e5b30b6faa5430c197faefb5e90",
+  "archive_vs_reproduction_72ps": {
+    "J_rms": 1.4525606223413293e-11,
+    "offset_rms": 1.5168008047466937e-11,
+    "max_wave_relative": 1.2141441403299594e-11,
+    "max_phase_deg": 4.796746505733772e-10,
+    "energy_rms": 2.729785580143517e-12
+  },
+  "wave_unit": "fraction",
+  "phase_unit": "degree"
+}

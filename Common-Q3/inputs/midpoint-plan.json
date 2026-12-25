@@ -1,0 +1,16 @@
+{
+  "id":"native-full-llg-short-strip-v1",
+  "parent":"c2b69a18be1bcb579ad2329b638171f34f0766796c2b3ea97e54232540f10387",
+  "prior_tiny_gate_sha":"1a4dd1d21ddc01dc31fd375aad6c321bf2d7001b1cabbb42978182bce6373fb3",
+  "linear_geometry":"9eb96e7e7930cc2c85aee08c9d5e351f43c85c7631585b9bb77fee42960abb1f",
+  "linear_raw":"e36773eaef9f24ea588526904d0c6368384f5a7be080536eaef8e514e6dc0365",
+  "scope":"4 ps forward, 320 x 8 x 2 nm, natural ends, same H2/H4 strip, same DMI, dipole, J, master, equilibrium and field as sample4, lab frame, no drive or normalization. Not a nonlinear transmission measurement.",
+  "method":"Implicit midpoint for explicit LL form of Gilbert damping, unrenormalized endpoints. Separate u=m-q. Static quadratic energy. Same resource and preservation requirements as parent.",
+  "steps_ps":[0.005,0.0025],
+  "alpha":[0,0.02],
+  "duration_ps":4,
+  "sample_ps":0.4,
+  "multipliers":{"coarse":[1],"fine":[1,2],"zero":[0]},
+  "gate":{"jacobian":1e-7,"adjoint":1e-10,"initial":0.001,"torque_T":1e-10,"unit":1e-12,"newton":1e-13,"linear_solve":1e-10,"energy_identity":1e-11,"moment_identity":1e-11,"monotonic":1e-12,"raw_conservation":1e-6,"energy_balance":1e-8,"wave_time":0.001,"phase_time_deg":0.1,"weak_linearity":0.01,"zero":1e-12},
+  "diagnostics":"Require derivative FD and cross seam tests plus brief actual steps on both damping settings before 4 ps. Check every step for length, residual, energy and moment identities scaled by total bias energy and total J. Peak excess energy plus cumulative damping error is relative to initial excess. For zero amplitude test max absolute drift only in addition to nondividing checks. Compare 3-component waveform and fixed [-83,-77] nm source probe x+iz at all 11 samples, unweighted phase RMS with minimum magnitude >1e-6 times reference RMS. Check weak linearity between full 1x and half 2x displacement. Also compare alpha=0 fine to the tangent Gauss-8 sample4 using 1% linearity gate. Do not infer a physical reflection coefficient."
+}

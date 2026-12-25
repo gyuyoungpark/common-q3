@@ -1,0 +1,10 @@
+# Direct runtime dependencies for the packaged strip examples, CPython 3.12 x64.
+# CMake, Ninja, compiler, CUDA toolkit and NVIDIA driver are host tools, see BUILD.md.
+numpy==2.4.2
+scipy==1.17.0
+matplotlib==3.10.8
+pillow==12.1.0
+pyovf==0.3.0
+tqdm==4.67.3
+psutil==7.2.2
+threadpoolctl==3.6.0

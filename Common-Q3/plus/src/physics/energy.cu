@@ -1,0 +1,124 @@
+#include "afmexchange.hpp"
+#include "altermagnet.hpp"
+#include "anisotropy.hpp"
+#include "antiferromagnet.hpp"
+#include "atmexchange.hpp"
+#include "cudalaunch.hpp"
+#include "demag.hpp"
+#include "dmi.hpp"
+#include "elasticenergies.hpp"
+#include "elastodynamics.hpp"
+#include "energy.hpp"
+#include "exchange.hpp"
+#include "ferromagnet.hpp"
+#include "field.hpp"
+#include "fieldops.hpp"
+#include "local_dmi.hpp"
+#include "magnetoelasticfield.hpp"
+#include "ncafm.hpp"
+#include "world.hpp"
+#include "zeeman.hpp"
+
+__global__ void k_energyDensity(CuField edens,
+                                const CuField mag,
+                                const CuField hfield,
+                                const CuParameter msat,
+                                const real prefactor) {
+  int idx = blockIdx.x * blockDim.x + threadIdx.x;
+
+  // When outside the geometry, set to zero and return early
+  if (!edens.cellInGeometry(idx)) {
+    if (edens.cellInGrid(idx))
+      edens.setValueInCell(idx, 0, 0.0);
+    return;
+  }
+  real Ms = msat.valueAt(idx);
+  real3 h = hfield.vectorAt(idx);
+  real3 m = mag.vectorAt(idx);
+  edens.setValueInCell(idx, 0, -prefactor * Ms * dot(m, h));
+}
+
+Field evalEnergyDensity(const Ferromagnet* magnet, const Field& h, real prefactor) {
+  Field edens(magnet->system(), 1);
+  if (magnet->msat.assuredZero()) {
+    edens.makeZero();
+    return edens;
+  }
+
+  cudaLaunch(edens.grid().ncells(), k_energyDensity, edens.cu(),
+             magnet->magnetization()->field().cu(), h.cu(), magnet->msat.cu(),
+             prefactor);
+  return edens;
+}
+
+real energyFromEnergyDensity(const Magnet* magnet, real edens) {
+  int ncells = magnet->system()->cellsInGeo();
+  real cellVolume = magnet->world()->cellVolume();
+  return ncells * cellVolume * edens;
+}
+
+Field evalTotalEnergyDensity(const Ferromagnet* magnet) {
+  Field edens(magnet->system(), 1, 0.0);
+  if (!exchangeAssuredZero(magnet)) {
+    edens += evalExchangeEnergyDensity(magnet);
+  }
+  if (!anisotropyAssuredZero(magnet)) {
+    edens += evalAnisotropyEnergyDensity(magnet);
+  }
+  if (!externalFieldAssuredZero(magnet)) {
+    edens += evalZeemanEnergyDensity(magnet);
+  }
+  if (!inhomoDmiAssuredZero(magnet)) {
+    edens += evalDmiEnergyDensity(magnet);
+  }
+  if (!homoDmiAssuredZero(magnet)) {
+    edens += evalHomoDmiEnergyDensity(magnet);
+  }
+  if (!demagFieldAssuredZero(magnet)) {
+    edens += evalDemagEnergyDensity(magnet);
+  }
+  if (!homoAfmExchangeAssuredZero(magnet)) {
+    edens += evalHomoAfmExchangeEnergyDensity(magnet);
+  }
+  if (!inHomoAfmExchangeAssuredZero(magnet)) {
+    edens += evalInHomoAfmExchangeEnergyDensity(magnet);
+  }
+  if (!atmExchangeAssuredZero(magnet)) {
+    edens += evalAtmExchangeEnergyDensity(magnet);
+  }
+  // magnetoelastics; works if host or if sublattice
+  if (!magnetoelasticAssuredZero(magnet)) {
+    edens += evalMagnetoelasticEnergyDensity(magnet);
+  }
+  // elastics; only works if independent host
+  if (!kineticEnergyAssuredZero(magnet)) {
+    edens += evalKineticEnergyDensity(magnet);
+  }
+  if (!elasticityAssuredZero(magnet)) {
+    edens += evalElasticEnergyDensity(magnet);
+  }
+  return edens;
+}
+
+Field evalTotalEnergyDensity(const HostMagnet* magnet) {
+  Field edens(magnet->system(), 1, 0.0);
+
+  for (const Ferromagnet* sub : magnet->sublattices())
+    edens += evalTotalEnergyDensity(sub);
+
+  if (!kineticEnergyAssuredZero(magnet)) {
+    edens += evalKineticEnergyDensity(magnet);
+  }
+  if (!elasticityAssuredZero(magnet)) {
+    edens += evalElasticEnergyDensity(magnet);
+  }
+  return edens;
+}
+
+real evalTotalEnergy(const Magnet* magnet) {
+  if (const Ferromagnet* mag = magnet->asFM())
+    return energyFromEnergyDensity(mag, totalEnergyDensityQuantity(mag).average()[0]);
+  if (const HostMagnet* mag = magnet->asHost())
+    return energyFromEnergyDensity(mag, totalEnergyDensityQuantity(mag).average()[0]);
+  throw std::invalid_argument("Cannot calculate energy of unknown magnet type.");
+}

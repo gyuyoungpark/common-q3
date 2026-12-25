@@ -1,0 +1,128 @@
+{
+  "A_J_per_m": 1.3e-11,
+  "D_J_per_m2": 0.001,
+  "Ms_A_per_m": 860000,
+  "arrival_ps": {
+    "forward": [
+      25.6,
+      57.6
+    ],
+    "reverse": [
+      32,
+      67.2
+    ]
+  },
+  "bias_y_T": 0.8,
+  "bounds_nm": [
+    -160,
+    160,
+    -4,
+    4
+  ],
+  "candidate": {
+    "H_nm": 4,
+    "aux_nm": 0.5,
+    "fine_left_of_nm": 0,
+    "id": "mixed"
+  },
+  "controls": [
+    {
+      "H_nm": 1,
+      "aux_nm": 0.5,
+      "id": "H1a05"
+    },
+    {
+      "H_nm": 2,
+      "aux_nm": 0.25,
+      "id": "H2a025"
+    }
+  ],
+  "dt_ps": [
+    0.2,
+    0.1
+  ],
+  "duration_ps": 72,
+  "gamma_rad_s_T": 176085900000,
+  "gate": {
+    "candidate_phase_deg": 1,
+    "candidate_wave_relative": 0.02,
+    "energy_relative": 1e-08,
+    "initial_representation_relative": 0.001,
+    "reference_phase_deg": 0.1,
+    "reference_wave_relative": 0.002,
+    "relative_linear_solve_residual": 1e-10,
+    "return_absolute_fraction": 0.0001,
+    "temporal_energy_norm_relative": 0.001,
+    "temporal_port_deg": 0.1,
+    "torque_T": 1e-10
+  },
+  "id": "finite-lossless-Cnv-Q3-Q2-320nm-single-interface-v1",
+  "interpretation": "Single in-plane lossless linearized DMI+finite dipole packet with one LFG/GCG seam. Physical time-domain net port flux on the same endpoint intervals. Endpoint damping and two upstream cuts test sensitivity. No isolated modal reflection claim without independent incident/outgoing positive power and certified separation. No shifting, scaling or time alignment.",
+  "kernels": [
+    {
+      "aux_nm": 0.5,
+      "raw_sha256": "b88d0cdf8e68f4811f2317d93f2dc2ba9b0b574fbaa2f13145dbc8d074a40b29",
+      "record_sha256": "7b55348d020522c2666f1f377abce0eb4ce235b7a6dd0c63d23f69c4ad64a275"
+    },
+    {
+      "aux_nm": 0.25,
+      "raw_sha256": "57b577093d4e10206591959196e349de3e115efca3bfc0ee794d10805edfcdbb",
+      "record_sha256": "9acb494f4a3a27bc6c561efac9977a3d014297b7b21196125103551888bac557"
+    }
+  ],
+  "limit": {
+    "bytes": 4294967296,
+    "cpu": 1,
+    "gpu": false,
+    "priority": "below normal",
+    "trajectory_seconds": 10800
+  },
+  "main_alpha": 0,
+  "output_cell_nm": 0.5,
+  "parent_dmi_validation_sha256": "58d8e10c4cb2bcfcd912b01f6ddd38c65630a8fec9ed1bffc236021fcbd75851",
+  "ports_nm": [
+    -56,
+    -48,
+    -24,
+    -12,
+    12,
+    24,
+    48,
+    56
+  ],
+  "probe_halfwidth_nm": 3,
+  "reference": {
+    "H_nm": 2,
+    "aux_nm": 0.5,
+    "id": "H2a05"
+  },
+  "return": {
+    "forward": {
+      "end_ps": 68,
+      "split_ps": 28
+    },
+    "reverse": {
+      "end_ps": 72,
+      "split_ps": 32
+    }
+  },
+  "sample_ps": 0.4,
+  "source": {
+    "amplitude": 0.0001,
+    "centres_nm": {
+      "forward": -80,
+      "reverse": 80
+    },
+    "ellipticity_source": "continuum +y thin-film dipole-exchange transverse amplitude ratio at registered central k; same real quadrature and opposite k for two directions; project a single analytic physical field using exact common load and consistent mass; tangent per own equilibrium",
+    "k_abs_rad_nm": 0.22,
+    "sigma_nm": 14,
+    "taper_end_nm": 52,
+    "taper_start_nm": 42
+  },
+  "termination": {
+    "begin_abs_x_nm": 128,
+    "max_alpha": 0.35,
+    "scope": "Separate otherwise identical termination control; no change to main natural edges and no inference of perfect absorption."
+  },
+  "thickness_nm": 2
+}
