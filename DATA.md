@@ -1,26 +1,26 @@
 # Common-Q3 data and offline checks
 
-## v7 · Dataset S1
+## Dataset S1
 
-Download the [v7 assets](https://github.com/gyuyoungpark/common-q3/releases/tag/v7). Extract the program, leave Dataset-S1.zip compressed and unpack Checks-S1.zip into Checks-S1/. The two archived studies have distinct geometries and units. Their mesh names are local to each study.
+Extract the [main ZIP](https://github.com/gyuyoungpark/common-q3/archive/refs/heads/main.zip) once. It contains `Common-Q3/`, `Checks-S1/` and `Dataset-S1.zip`. Leave the dataset compressed. The two archived studies have distinct geometries and units. Their mesh names are local to each study.
 
 | Paper | Where to look |
 |---|---|
 | Section 4.1, Supplementary Table S1 and Fig. S2 | Original linearized probe CSVs at the dataset root and the stored pairings in Checks-S1/results |
 | Section 4.4, Fig. 5, Tables S6 and S7 | RF1/analysis.json, RF1/comparisons.csv, RF1/medians.csv and RF1/cost.csv |
 | Supplementary Fig. S3 | RF1/profiles.npz, RF1/pickup_check.json and the per-process fields in RF1/runs |
-| Figures 2–4 and Tables S3 and S4 | Original v6 three-component strip data, below |
+| Figures 2–4 and Tables S3 and S4 | [Three-component strip data](#three-component-strip-data) |
 
 From the directory containing Common-Q3/ and Dataset-S1.zip run the following commands. Only the plots require NumPy and ReportLab. These commands do not launch simulations.
 
     python -I -B Common-Q3/rf1/verify_records.py Dataset-S1.zip
     python -I -B Checks-S1/rf_figures.py Dataset-S1.zip new-figures
 
-See [the offline guide](Checks-S1/README.md) for the remaining checks. The historical hashes in the original receipts identify the earlier inputs. The v7 checksums identify the three release ZIP files.
+See [the offline guide](Checks-S1/README.md) for the remaining checks. The receipts identify the inputs used for each study. See [Paper archives](#paper-archives) for exact file identities.
 
-## v6 · Three-component strip data
+## Three-component strip data
 
-[Download Common-Q3-CPiP-Data.zip](https://github.com/gyuyoungpark/common-q3/releases/download/v6/Common-Q3-CPiP-Data.zip) from the unchanged v6 release. The data cover a 320 × 8 × 2 nm strip with interfacial DMI. The archive uses historical identifiers. The following paths are relative to Common-Q3-Data/.
+[Download Common-Q3-CPiP-Data.zip](https://github.com/gyuyoungpark/common-q3/releases/download/v6/Common-Q3-CPiP-Data.zip) only for the full trajectory and reproduction checks. The data cover a 320 × 8 × 2 nm strip with interfacial DMI. The archive uses historical identifiers. The following paths are relative to Common-Q3-Data/.
 
 ## Find the original measurements
 
@@ -45,7 +45,7 @@ The CSVs in reproduction/ use fractions for relative RMS differences and degrees
 
 ## Supporting evidence
 
-The run index (`reproduction/run-index.json`) separates identifiers for the tested software from those of the accompanying public program archive. The public identifiers match the current program ZIP and its SHA256SUMS.txt. The earlier public identifiers are retained under prior_public_distribution. Documentation updates did not change the solver or the reported trajectories.
+The run index (`reproduction/run-index.json`) separates identifiers for the tested software from those of the accompanying public program archive. The public identifiers refer to the program ZIP distributed with those trajectories and its SHA256SUMS.txt. The earlier public identifiers are retained under prior_public_distribution. Documentation updates did not change the solver or the reported trajectories.
 
 - Reverse time-step diagnostic (`diagnostics/README.md`) identifies the original 5/2.5 fs pair and gives the signed quadratic terms, time windows and overlapping element selections behind the discussion in Section 4.2 and Supplementary Section S3. These archived shares describe the first failed comparison only.
 - Historical tables S1–S15 (`supplement-tables/README.md`) reproduce the table rows at manuscript precision. Secondary film, periodic-cell and spectral results are available here as table values. Their complete original array sets are outside this archive.
@@ -63,13 +63,17 @@ The next two commands require NumPy (the historical environment used 2.4.2). The
     python -B -I -X utf8 historical/verify.py --with-half --with-h2
     python -B -I -X utf8 reproduction/verify_reproduction.py --replay
 
-The original verifier evaluates the H norm from recorded sums. The repeat checker compares previously saved H evaluations. Neither rebuilds the Hessian. The repeat records (`reproduction/README.md`) describe the separate Cartesian check and the scope of each output. Instructions for computing fresh trajectories and their time comparisons are in Common-Q3-CPiP-Program.zip. Keep archived outputs separate from a new run.
+The original verifier evaluates the H norm from recorded sums. The repeat checker compares previously saved H evaluations. Neither rebuilds the Hessian. The repeat records (`reproduction/README.md`) describe the separate Cartesian check and the scope of each output. The [program guide](Common-Q3/README.md) covers new trajectories and time comparisons. Keep archived outputs separate from a new run.
 
 ## Interpretation
 
 The mixed reverse 5/2.5 fs pair failed the 0.1% whole-field energy-norm criterion. The 2.5/1.25 fs pair passed. A successful check must retain both decisions. The matched transmission comparison uses 2.5 fs for both meshes. The reference shares the dipole pitch with the mixed mesh in each direction. Agreement on this strip does not establish broadband reflectance, independent nonlinear spatial convergence, portability across hardware or a cost advantage over adaptive finite elements.
 
+## Paper archives
+
+Use the [repository](https://github.com/gyuyoungpark/common-q3) for ongoing work. For the exact files cited in the paper, the [local response archive](https://github.com/gyuyoungpark/common-q3/releases/tag/v7) and [original strip archive](https://github.com/gyuyoungpark/common-q3/releases/tag/v6) remain fixed. [RELEASE-SHA256SUMS.txt](RELEASE-SHA256SUMS.txt) identifies the three ZIP files in the local response archive. The optional transfer check reads the [original program ZIP](https://github.com/gyuyoungpark/common-q3/releases/download/v7/Common-Q3-CPiP-Program.zip) and verifies its SHA-256 before loading the finite-element modules.
+
 ## Attribution and reuse
 
-The upstream MuMax+ citation and license are preserved in historical/CITATION.cff and historical/LICENSE. They credit the upstream software. Refer to the accompanying Common-Q3 article and the data record when using these trajectories. The verification scripts follow the accompanying GPL-3.0-only software terms. The original numerical research data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data attribution and scope](LICENSE-DATA.md) and the [v6 release](https://github.com/gyuyoungpark/common-q3/releases/tag/v6). The archive assigns no additional rights to third-party material.
+The upstream MuMax+ citation and license are preserved in historical/CITATION.cff and historical/LICENSE. They credit the upstream software. Refer to the accompanying Common-Q3 article and the data record when using these trajectories. The verification scripts follow the accompanying GPL-3.0-only software terms. The original numerical research data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data attribution and scope](LICENSE-DATA.md). The archive assigns no additional rights to third-party material.
 

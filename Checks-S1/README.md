@@ -1,8 +1,8 @@
 # Checks-S1 | Common-Q3
 
-These checks use archived signals and a static scalar field. They never run a micromagnetic trajectory. The packaged v6 driver still covers the three-component examples. This supplement does not regenerate the original linearized CPU fields.
+These checks use archived signals and a static scalar field. They never run a micromagnetic trajectory. The strip driver covers the three-component examples. This supplement does not regenerate the original linearized CPU fields.
 
-Extract Checks-S1.zip into its own folder. Run the following commands there with the accompanying Dataset-S1.zip and Common-Q3-CPiP-Program.zip one level above it. Choose a fresh output folder. Python 3.10 or later suffices for the probe analysis. The static test uses NumPy and SciPy. Only the optional vector plots require ReportLab.
+Run the commands from `Checks-S1/` in the extracted repository. The probe check reads the included `../Dataset-S1.zip`. Only `transfer.py` needs the [exact program ZIP](https://github.com/gyuyoungpark/common-q3/releases/download/v7/Common-Q3-CPiP-Program.zip). Save it next to `Dataset-S1.zip` and keep it compressed. Choose a fresh output folder. Python 3.10 or later suffices for the probe analysis. The static test uses NumPy and SciPy. Only the optional vector plots require ReportLab.
 
 ```text
 python -B -I probes.py ../Dataset-S1.zip rerun
@@ -27,8 +27,7 @@ python -B -I plots.py rerun rerun/figures
 
 ## Local harmonic drive (RF1)
 
-Run these commands from this checks directory. The first example assumes
-that extracting the program under the parent directory created Common-Q3/.
+Run these commands from this checks directory. The first example reads the adjacent Common-Q3/ directory.
 The second needs only NumPy, ReportLab and the data ZIP.
 
     python -I -B ../Common-Q3/rf1/verify_records.py ../Dataset-S1.zip

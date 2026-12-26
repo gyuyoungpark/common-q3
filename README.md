@@ -6,7 +6,9 @@ Gyuyoung Park · Center for Semiconductor Technology, Korea Institute of Science
 
 Common-Q3 evaluates a constrained cubic finite-element magnetization on a separate, uniform dipole grid. Each cell passes the magnitude and direction of its average to the MuMax+ solver. The transpose projection returns the energy derivative to the magnetic nodes on both sides of the mesh transition.
 
-[v7 software and Dataset S1](https://github.com/gyuyoungpark/common-q3/releases/tag/v7) · [Original strip trajectories, v6](https://github.com/gyuyoungpark/common-q3/releases/tag/v6) · [Program guide](Common-Q3/README.md) · [Data guide](DATA.md)
+**[Download Common-Q3 with Dataset S1 and offline checks](https://github.com/gyuyoungpark/common-q3/archive/refs/heads/main.zip)**
+
+We maintain one working copy on `main`. Extract the ZIP once and leave `Dataset-S1.zip` compressed. The [program](Common-Q3/README.md), [verification scripts](Checks-S1/README.md) and [data guide](DATA.md) are in the same folder. The optional [full strip trajectories](https://github.com/gyuyoungpark/common-q3/releases/download/v6/Common-Q3-CPiP-Data.zip) are a separate download (599 MB).
 
 ## Local harmonic susceptibility
 
@@ -20,7 +22,7 @@ A 20 GHz transverse drive with a 5.5 nm spatial period tests where refinement ma
 
 With a finer reference (1 nm elements, 0.125 nm dipole grid), the centered patch differed by 0.123%. Its median peak Windows private commit was 242.3 MiB, compared with 375.4 MiB on uniform H2. Median assembly and solve times were 2.153 and 2.106 s in three processes per mesh. There was no measured speedup. Agreement in the driven response does not certify the weak exterior field or a need for a large environment.
 
-To inspect the local records, download Dataset-S1.zip next to this README and run the following from the repository root. No simulation or GPU is required.
+From the extracted folder, check the saved records with Python. This step needs no GPU and runs no simulation.
 
 ```shell
 python -I -B Common-Q3/rf1/verify_records.py Dataset-S1.zip
@@ -28,9 +30,9 @@ python -I -B Common-Q3/rf1/verify_records.py Dataset-S1.zip
 
 See the [RF1 guide](Common-Q3/rf1/README.md) for the optional CPU run and [Checks-S1](Checks-S1/README.md) for plotting.
 
-## Original strip results (v6)
+## Original strip results
 
-Download **Common-Q3-CPiP-Data.zip** and unpack it. From the extracted directory, check the inventory with Python 3.12. These checks do not require a GPU or a simulation.
+Download [Common-Q3-CPiP-Data.zip](https://github.com/gyuyoungpark/common-q3/releases/download/v6/Common-Q3-CPiP-Data.zip) and unpack it. From the extracted directory, check the inventory with Python 3.12. These checks do not require a GPU or a simulation.
 
 ```shell
 cd Common-Q3-Data
@@ -38,11 +40,11 @@ python -B -I -X utf8 verify_files.py
 python -B -I -X utf8 reproduction/verify_reproduction.py
 ```
 
-The second check should report `REPRODUCED_WITH_PRIOR_REVERSE_FAILURE`. Read [the data guide](DATA.md) for the scope of each test, optional NumPy replay, sampled data and the failure history. Each release supplies its own checksums.
+The second check should report `REPRODUCED_WITH_PRIOR_REVERSE_FAILURE`. Read [the data guide](DATA.md) for the scope of each test, optional NumPy replay, sampled data and the failure history. The archive includes a file manifest.
 
 ## Run the program
 
-The [Common-Q3](Common-Q3/) directory contains the complete distributed program. It also ships as **Common-Q3-CPiP-Program.zip**. GitHub's automatic source archives contain the repository tree. The large trajectory archive is a separate release asset.
+The [Common-Q3](Common-Q3/) directory contains the source, example inputs and expected outputs.
 
 Start in the program directory with the two standard-library checks.
 
@@ -63,11 +65,13 @@ In a 320 × 8 × 2 nm strip with interfacial DMI and dipolar interactions, a wea
 | Fine to coarse | 0.5 nm | 0.008179% | 0.001198° |
 | Coarse to fine | 0.25 nm | 0.007369% | 0.004164° |
 
-The reverse mixed 5/2.5 fs pair exceeded the 0.1% whole-field energy-norm criterion at 0.136740%. The 2.5/1.25 fs comparison passed at 0.035195%. The release preserves both decisions.
+The reverse mixed 5/2.5 fs pair exceeded the 0.1% whole-field energy-norm criterion at 0.136740%. The 2.5/1.25 fs comparison passed at 0.035195%. The archive preserves both decisions.
 
 The measurements concern transmission over 72 ps. The shared dipole error, independent nonlinear spatial convergence, broadband packet reflectance and a cost advantage over adaptive finite elements remain open.
 
 ## Attribution and licenses
+
+For reproducible citations, record the commit you used. The [data guide](DATA.md#paper-archives) links to the fixed files cited in the paper.
 
 - Common-Q3 code and verification scripts use [GPL-3.0-only](LICENSE). Bundled components keep their own notices.
 - The original numerical research data use [CC BY 4.0](LICENSE-DATA.md).
