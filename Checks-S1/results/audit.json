@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": "933702d485c71f952662397c0390184c7b374e7017f60af9bfbdb1c73c6b067a",
+  "trace_rows": 5792,
+  "original_probe_records": 24,
+  "original_comparisons": 6,
+  "scalar_values_checked": 60,
+  "max_abs_diff_fraction_or_degree": 2.37548695991574e-16,
+  "step_ps_reverse": 0.05,
+  "post_hoc_row": {
+    "row": 7,
+    "trial": "R-H1a025",
+    "reference": "R-H1a05",
+    "h0_nm": "1",
+    "a0_nm": "0.5",
+    "h_nm": "1",
+    "a_nm": "0.25",
+    "wave_pct": 0.2925607233280161,
+    "wave_x_nm": -56,
+    "phase_deg": 0.16436286822777982,
+    "phase_x_nm": -56,
+    "passed": false
+  }
+}

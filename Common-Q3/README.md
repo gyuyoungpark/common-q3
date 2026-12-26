@@ -10,7 +10,7 @@ The source, example, expected output and both launch fields are included. A nati
 
 The packaged driver reproduced the mixed forward **4 ps** example. Against the archived record at 2.5 fs the relative RMS differences were 6.34e-12 for the displacement and 4.73e-12 for the source signal, with 2.73e-10 degrees of phase RMS.
 
-The original packaged driver and its private DOUBLE build reproduced **nine 72 ps trajectories**, with 181 observations per trajectory. Eight used the standard command. The mixed reverse 1.25 fs run used the separate timing screen in Section 3. For repeats against the archived runs on the **same mesh at the same step**, the largest downstream waveform difference was 1.21414e-9% and the largest phase RMS difference was 4.79675e-10 degrees. The [provenance record](provenance/reproduction.json) identifies the tested archive. This edition retains its solver, inputs and expected outputs. The portable version of the exception launcher has had a static review only.
+The original packaged driver and its private DOUBLE build reproduced **nine 72 ps trajectories**, with 181 observations per trajectory. Eight used the standard command. The mixed reverse 1.25 fs run used the separate timing screen in Section 3. For repeats against the archived runs on the **same mesh at the same step**, the largest downstream waveform difference was 1.21414e-9% and the largest phase RMS difference was 4.79675e-10 degrees. The [provenance record](provenance/reproduction.json) identifies the tested archive. This edition preserves the strip solver, inputs and expected outputs. It adds the RF1 harmonic example as a separate directory. The portable version of the exception launcher has had a static review only.
 
 ### How the transmission comparison was selected
 
@@ -24,6 +24,10 @@ The table compares the mixed 2/4 nm mesh with the uniform 2 nm mesh (H2) at that
 | Reverse | 0.25 | 32.0–67.2 | 0.007369% at −12 nm | 0.004164° at −12 nm |
 
 The comparison includes the projection of the initial field and propagation through the strip. Both solutions can share a dipole discretization error. Broadband packet reflectance, independent nonlinear H2 spatial convergence, cross-machine reproducibility and cost advantages over adaptive finite elements remain open.
+
+## Local harmonic drive (CPU only)
+
+The [RF1 example](rf1/README.md) covers Figure 5, Figure S3 and Tables S6 and S7. Use its offline reader to inspect the local susceptibility data without starting a simulation. The comparison tests where to place the fine elements. Centering them on the excitation reduced the response discrepancy and peak private memory relative to the respective coarse and fine controls. We found no speedup over uniform fine elements. These results are separate from the DMI strip below.
 
 ## 1. Start without a GPU calculation
 
@@ -87,7 +91,7 @@ After all rows of one direction are complete, run the corresponding comparison o
     python -B -I q3.py compare forward --root ../q3-out
     python -B -I q3.py compare reverse --root ../q3-out
 
-Figure 1 shows the transfer between the Q3 field and the dipole grid. The mixed-mesh runs at 2.5 fs provide the space-time maps in Figure 2. The reports in comparison-forward and comparison-reverse cover time refinement (Figure 3 and Table S17) and transmitted signals (Figure 4). The archived port_errors docstring in driver/score.py uses the earlier numbering for the transmission plot, now Figure 4.
+Figure 1 shows the transfer between the Q3 field and the dipole grid. The mixed-mesh runs at 2.5 fs provide the space-time maps in Figure 2. The reports in comparison-forward and comparison-reverse cover time refinement (Figure 3 and Table S3) and transmitted signals (Figure 4). The archived port_errors docstring in driver/score.py uses the earlier numbering for the transmission plot, now Figure 4.
 
 The JSON reports express relative differences as fractions and phase differences in degrees. The table above converts relative waveform differences to percent. Each time pair requires H and J errors and maximum waveform error at most 0.001, and phase RMS at most 0.1 degree. At the matched step, both the tangent and Cartesian initial fields must agree to within 0.001 after averaging on the common 0.5 nm observation grid. Every downstream probe must meet a waveform limit of 0.02 and a phase limit of 1 degree. No phase, time or amplitude fit is made. [FILES.md](FILES.md#output-of-compare) specifies the sampling, phase mask and quadratic forms.
 
@@ -99,6 +103,6 @@ The expected statuses are MATCHED_PASS forward and REFINED_PASS_PRIOR_FAIL rever
 - plus/ contains the native sources, pybind11, upstream Python package and the experimental common_q3 module, including its linear solver. Use this README for the packaged examples. The upstream examples and class documentation describe additional APIs.
 - driver/propagate.py handles the nonlinear strip and CPU time norm. driver/score.py evaluates time, initial-state and transmission differences. driver/limits.py restricts only the worker. q3.py is the entry point.
 - [FILES.md](FILES.md) identifies all inputs, outputs, units and the independent replay route for the saved results.
-- SHA256SUMS.txt covers this release. Documentation, provenance and the optional launcher change the manifest identity. All pre-existing source code, inputs and expected files remain byte-identical. Start with a fresh result root because the driver rejects records from a different manifest or build.
+- SHA256SUMS.txt covers this release. The added CPU test and revised documentation give this edition a different manifest identity from v6. All pre-existing source code, inputs and expected files remain byte-identical. Start with a fresh result root because the driver rejects records from a different manifest or build.
 
 The target platform is Windows x64. A worker uses one allowed logical CPU, below-normal priority, a 4 GiB process private-commit limit and a 10,800 s wall deadline. GPU memory is separate. The hard memory guard needs Windows Job Object support. The alternate Linux guard requires an existing private cgroup v2 limited to 4 GiB or less. Linux is unvalidated. Do not use these examples to schedule jobs on an occupied machine.

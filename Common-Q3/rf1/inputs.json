@@ -1,0 +1,31 @@
+{
+  "before": "2026-12-26T13:51:20.626676+00:00",
+  "guard": {
+    "cpu": [
+      15
+    ],
+    "priority": "BELOW_NORMAL_PRIORITY_CLASS",
+    "cap_bytes": 4294967296
+  },
+  "external": {
+    "cpip-q3-submission-v6-author/s1-crosscheck-v1/release/Common-Q3-CPiP-Program.zip": "c440e48eab770db1474ac6f129877bf5891910130263f1bc47b575a8001f852d",
+    "dipole-refinement-memory-20261118-v1/physical-runs/f40h2a025-v1/kernel/completed.json": "9acb494f4a3a27bc6c561efac9977a3d014297b7b21196125103551888bac557",
+    "dipole-refinement-memory-20261118-v1/physical-runs/f40h2a025-v1/kernel/raw-kernel.npz": "57b577093d4e10206591959196e349de3e115efca3bfc0ee794d10805edfcdbb",
+    "aux0125-memory-20261120-v2/physical-runs/kernel-a0125-v1/kernel/completed.json": "2372fc5554ebf0479d36259ce24750a234d3afb22e7d9a67b2674bcc6700ee77",
+    "aux0125-memory-20261120-v2/physical-runs/kernel-a0125-v1/kernel/raw-kernel.npz": "adde4e3b506c5d67563be0e105538aa9f86e162a8743411b477a766ed1a90e6e"
+  },
+  "local": {
+    "inputs/N0.125.npy": "11b70eda358f750160e7bcf7241e3b3915368acccc32c386795bf2967328ad3d",
+    "inputs/N0.25.npy": "a19aab2c30c169640f357d756f451191f80a1b2522c26b0a85f53072c24cb46f",
+    "inputs/_reference/backend_demag_v1.py": "22408cbf6268738aa5408603195461a0031c927514a76ad5d853cb02aaad118c",
+    "inputs/_reference/__init__.py": "527f40c75012c70b2b6924d5132de26ccb8ca76c70fb72fe55cd91cc5a48c3e0",
+    "inputs/_reference/independent_fe/assembly.py": "589e5ca7fa8e90fb4f86b2ffe2b11402ed9463784ceeb79cfb0a309dff05a11e",
+    "inputs/_reference/independent_fe/basis.py": "aa5e57f47fda3a2f6b6eb2e2baba296175f366c87e2d3e89aa381d07d709075a",
+    "inputs/_reference/independent_fe/exchange_material_v1.py": "877dcfddc8563ed1a7ba63a016dd8ec60d0ba00f2b84c09773b4356414ed96d0",
+    "inputs/_reference/independent_fe/loads.py": "9518937ab9844c56d917de45f670d3bb582a8ef159bd76cf33a73df154dd52f1",
+    "inputs/_reference/independent_fe/mesh.py": "9ca770a988201b33ad068981c460a5d22e1205cd189eaed67af3d1b3dabb3b85",
+    "inputs/_reference/independent_fe/space.py": "e5b025f656f303c6a646b41c49a38aa9ac93ae70d2d1694e60b92b2e20a8b967",
+    "inputs/_reference/independent_fe/__init__.py": "088a27111f602dafec6c61fb0934c044b350de5376d3bd75634432665d666ac7"
+  },
+  "plan": "59981b9bf6eff8f0f8ab9c6c21fa6169678e9507b4e0fbe2cecadc68c08cb40b"
+}

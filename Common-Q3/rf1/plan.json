@@ -1,0 +1,25 @@
+{
+  "test": "RF1, one local patterned transverse field, single harmonic, single finite film",
+  "question": "At fixed dipole spacing, does the driven-region complex response require local magnetic refinement relative to uniform H4? Not a propagating packet, nonlinear, DMI or adaptive-FE claim.",
+  "basis": "v6 constrained continuous tensor Q3 with integrated nodal MsV and one adjoint free-space cuboid demag. Thickness-uniform linearized LLG at +z. Natural exchange boundary.",
+  "bounds_nm":[-64,64,-8,8], "thickness_nm":2, "Ms_A_m":860000, "A_J_m":1.3e-11, "D_J_m2":0,
+  "Bz_T":2, "gamma_rad_s_T":176085900000, "alpha":0.02, "GHz":20,
+  "drive":{"shape":"g=exp(-0.5*((x-x0)/sigma)^2)*cos(2*pi*(x-x0)/lambda), uniform y, B1*g*e_x exp(+i omega t), no retuning or nodal sampling","B1_T":0.0001,"x0_nm":0.7,"sigma_nm":6,"lambda_nm":5.5,"Gauss":16,"audit_Gauss":24},
+  "design_reason":"An idealized nanoscale effective-field grating confined to a few periods. H4 and H2 have approximately 4.13 and 8.25 Q3 node intervals per period. The 20 GHz drive is below gamma*(Bz-mu0*Ms)/(2*pi), avoiding resonant tuning. x0 avoids alignment with element faces.",
+  "cases_base_nm_and_patch_and_aux_nm":{
+    "H2":[2,null,0.25],"H1":[1,null,0.25],"H2a":[2,null,0.125],"H1a":[1,null,0.125],
+    "H4":[4,null,0.25],"mixed":[4,[-24,24],0.25],"shift":[4,[-56,-8],0.25]},
+  "primary":"chi=(integral g*u_x dV)/(B1 integral g^2 dV) in 1/T, same analytic antenna for source and receiver, no fit or time/phase rescaling. e=100*abs(chi_test/chi_ref-1) is relative one-period real waveform RMS. Phase=abs(principal arg(chi_test/chi_ref)) in degrees.",
+  "reference_edges_test_denominator":[["H2","H1"],["H2","H2a"],["H1","H1a"],["H2a","H1a"]],
+  "reference_max_pct_deg":[0.2,0.1],"candidate_max_pct_deg":[2,1],
+  "gate":"Require QA and all four reference edges under both limits. Compare H4,mixed,shift to H2 at a=0.25. Desired finding requires H4 fail either candidate limit and mixed pass both; require same verdict also versus H1a for robustness. Secondary stronger flag requires H4 >5% and shift fails, with identical independent nodes in mixed and shift. Reference differences are empirical, not bounds. If gates fail report them and do not redesign.",
+  "diagnostics":"Common 0.25 nm volume-averaged transverse complex field relative L2 (both components, no alignment) over full strip, center |x|<24, interfaces ||x|-24|<4 and exterior |x|>=24. Auxiliary 0.125 results averaged 2x2. Compare absolute regional errors as fraction of full reference norm for weak-signal zones. Also RF loss. Neither diagnostic substitutes for primary nor has a pass claim.",
+  "qa":{"positive_J_and_static_axial_field":true,"moment_sum_rel":1e-11,"max_PTvolume_moment_rel":1e-9,"max_Pconstant_abs":1e-10,"torque_T":1e-10,"max_rhs_quadrature_rel":1e-10,"reciprocity_rel":1e-9,"true_relative_residual":1e-10,"relative_loss_balance":1e-6,"max_transverse":0.01,"repeat_chi_rel":1e-9},
+  "solve":"scipy GMRES in sqrt(J) coordinates, 2-component complex, target rtol 1e-12, restart 40, 10 cycles, circular local exchange plus bias LU preconditioner. Check actual residual. No competing jobs touched.",
+  "cost":"Fresh processes on one fixed logical CPU, below normal priority, 1 thread, 4 GiB private commit hard limit per worker, 3 h max each. Reference checks once. 3 main cases repeated three times in cyclic order. Median from mesh assembly incl P and FFT plan, loads and LU through converged solution, excluding Python imports, common cached raw kernel file read and extra QA/output. Also log wall incl startup and QA, CPU time, peak private commit and working set. No speedup inferred from node counts. No large run.",
+  "order":["H2","H1","H2a","H1a","mixed","H4","mixed","H4","H2","H4","H2","mixed","shift"],
+  "source_sha256":"c440e48eab770db1474ac6f129877bf5891910130263f1bc47b575a8001f852d",
+  "kernels":{
+    "0.25":["dipole-refinement-memory-20261118-v1/physical-runs/f40h2a025-v1/kernel","9acb494f4a3a27bc6c561efac9977a3d014297b7b21196125103551888bac557","57b577093d4e10206591959196e349de3e115efca3bfc0ee794d10805edfcdbb"],
+    "0.125":["aux0125-memory-20261120-v2/physical-runs/kernel-a0125-v1/kernel","2372fc5554ebf0479d36259ce24750a234d3afb22e7d9a67b2674bcc6700ee77","adde4e3b506c5d67563be0e105538aa9f86e162a8743411b477a766ed1a90e6e"]}
+}

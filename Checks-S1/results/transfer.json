@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "c440e48eab770db1474ac6f129877bf5891910130263f1bc47b575a8001f852d",
+  "python": "3.12.12",
+  "numpy": "2.4.2",
+  "scipy": "1.17.0",
+  "tests": [
+    {
+      "a_nm": 0.5,
+      "shape": [
+        10240,
+        24025
+      ],
+      "nullity_lower_bound": 13785,
+      "exact_pattern": [
+        "0",
+        "0"
+      ],
+      "max_abs_Pf": 9.2821583752567e-14,
+      "max_abs_error": 9.2821583752567e-14,
+      "max_constant_error": 4.440892098500626e-15,
+      "max_relative_moment_error": 2.3146850621586614e-14
+    },
+    {
+      "a_nm": 0.25,
+      "shape": [
+        40960,
+        24025
+      ],
+      "nullity_lower_bound": 0,
+      "exact_pattern": [
+        "3/8",
+        "-3/8",
+        "-3/8",
+        "3/8"
+      ],
+      "max_abs_Pf": 0.37500000000008804,
+      "max_abs_error": 1.1440848268762238e-13,
+      "max_constant_error": 7.105427357601002e-15,
+      "max_relative_moment_error": 2.361923532814953e-14
+    }
+  ]
+}

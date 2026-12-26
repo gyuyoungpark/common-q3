@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "Cite this release when using Common-Q3 and credit the upstream MuMax+ work. See LICENSE-DATA.md for the research data."
 type: software
-title: "Common-Q3 for MuMax+: Spin-wave transmission on locally refined micromagnetic meshes"
+title: "Common-Q3: Independent refinement of the magnetization mesh and dipole grid in micromagnetic simulations"
 authors:
   - family-names: Park
     given-names: Gyuyoung
     affiliation: "Center for Semiconductor Technology, Korea Institute of Science and Technology (KIST)"
-version: "v6"
+version: "v7"
 license: GPL-3.0-only
 repository-code: "https://github.com/gyuyoungpark/common-q3"
-url: "https://github.com/gyuyoungpark/common-q3/releases/tag/v6"
+url: "https://github.com/gyuyoungpark/common-q3/releases/tag/v7"
 keywords:
   - micromagnetics
   - spin waves

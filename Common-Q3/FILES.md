@@ -48,7 +48,7 @@ Waveform RMS uses all samples in each arrival window, with half weight at both e
 
 The native trajectory driver requires a positive lower estimate for the tangent Hessian at the relaxed equilibrium. In the separate comparison, the CPU reconstructs the tangent quadratic form from the saved equilibrium and the supplied kernel. It checks nonnegative values for the sampled differences and positive values for the sampled reference states. These tests do not compute the full Hessian spectrum.
 
-The mixed 5 fs and 2.5 fs cases use GMRES for the midpoint corrections. The mixed 1.25 fs and both H2 steps use the short-step solver. Section S14.6 reports the limited GMRES cross-checks. The H2 pilots compare the first three steps. The historical mixed 1.25 fs solver comparison spans 4 ps.
+The mixed 5 fs and 2.5 fs cases use GMRES for the midpoint corrections. The mixed 1.25 fs and both H2 steps use the short-step solver. Supplementary Section S3.3 describes the strip solvers. The limited GMRES cross-checks belong to the older solver records. The H2 pilots compare the first three steps. The historical mixed 1.25 fs solver comparison spans 4 ps.
 
 ## Separate archived-data route
 
@@ -65,3 +65,7 @@ In Common-Q3-Data/historical/ use CPython 3.12 and NumPy 2.4.2 to inspect the 39
 The recorded status is REFINED_PASS_PRIOR_FAIL. The verifier reconstructs signals from saved observations. Its H metric uses archived quadratic sums. It cannot reproduce a trajectory or a full intermediate-field audit. The historical records predate the portable driver. The companion data also document the subsequent 4 ps and 72 ps reproductions. The comparison command in the present program instead evaluates newly generated nonlinear time pairs. It does not repeat the archive's linear, damping, doubled-input and cache tests or the earlier finite-film benchmarks.
 
 For the original reverse time-pair failure, see diagnostics/reverse-clock.json in the data archive. Its exchange and time partitions use different groupings. The coarse half overlaps the transition region. For the separate linearized CPU and native comparison at fixed mesh, see linear-control/README.md. The offline trace checks do not rerun that comparison.
+
+## Additional CPU example
+
+See rf1/README.md for the independent CPU workflow. Dataset S1 accompanies this edition. The original strip CSV and driver labels S14 and S17 are historical; use the archive key in Section S6.3. The current time-step table is S3.
